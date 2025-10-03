@@ -1,0 +1,45 @@
+/* Reset CSS de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body global */
+.app-body {
+  font-family: "Inter", sans-serif;
+  background-color: #f9f9f9;
+  color: #111;
+}
+
+/* Header global */
+.app-header {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+/* Footer global */
+.app-footer {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+/* Styles pour le contenu principal (Main) */
+main {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 70px); /* 70px = header */
+}
+
+/* Liens globaux */
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

@@ -1,27 +1,68 @@
 {
   "compilerOptions": {
+    // Version cible de JavaScript pour la compilation
     "target": "ES2017",
+
+    // Bibliothèques à inclure pour les types (DOM, ESNext)
     "lib": ["dom", "dom.iterable", "esnext"],
+
+    // Permet d'importer des fichiers JS dans un projet TypeScript
     "allowJs": true,
+
+    // Ignore la vérification des types dans les fichiers de dépendances
     "skipLibCheck": true,
+
+    // Active toutes les vérifications strictes de TypeScript
     "strict": true,
+
+    // Ne génère pas de fichiers .js à la compilation (Next.js s'en charge)
     "noEmit": true,
+
+    // Active la compatibilité avec les modules CommonJS
     "esModuleInterop": true,
+
+    // Type de module à utiliser
     "module": "esnext",
+
+    // Méthode de résolution des modules
     "moduleResolution": "bundler",
+
+    // Permet d'importer des fichiers JSON comme modules
     "resolveJsonModule": true,
+
+    // Vérifie chaque fichier isolément
     "isolatedModules": true,
+
+    // Conserve le JSX tel quel (Next.js le compile)
     "jsx": "preserve",
+
+    // Active la compilation incrémentale pour gagner du temps
     "incremental": true,
+
+    // Plugins spécifiques à Next.js
     "plugins": [
-      {
-        "name": "next"
-      }
+      { "name": "next" }
     ],
+
+    // Base URL pour les imports absolus (ici src/)
+    "baseUrl": "src",
+
+    // Alias pour éviter les chemins relatifs longs
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./*"],                     // Tous les fichiers dans src
+      "@/components/*": ["components/*"], // src/components
+      "@/styles/*": ["styles/*"]          // src/styles
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+
+  // Fichiers à inclure pour la compilation
+  "include": [
+    "next-env.d.ts",        // Types Next.js
+    "**/*.ts",              // Tous les fichiers TS
+    "**/*.tsx",             // Tous les fichiers TSX
+    ".next/types/**/*.ts"   // Types générés par Next.js
+  ],
+
+  // Fichiers à exclure de la compilation
   "exclude": ["node_modules"]
 }
